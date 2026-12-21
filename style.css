@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 24px 12px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef0fb;
+  color: #1f2140;
+}
+main {
+  max-width: 700px;
+  margin: auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  border-top: 8px solid #4338ca;
+}
+h1 {
+  margin: 0 0 16px;
+}
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #c5c8e0;
+  border-radius: 5px;
+  font: inherit;
+}
+input:disabled {
+  background: #e8e9f3;
+}
+button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 5px;
+  background: #4338ca;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+button.delete {
+  background: #be123c;
+}
+button.gray {
+  background: #64748b;
+}
+#message {
+  min-height: 22px;
+  margin: 10px 0;
+  color: #be123c;
+}
+.scroll {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  border: 1px solid #d5d7ea;
+  padding: 9px;
+  text-align: left;
+}
+th {
+  background: #e0e2fa;
+}
+td:last-child {
+  white-space: nowrap;
+}
+tr.editing {
+  background: #fef3c7;
+}
